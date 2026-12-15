@@ -37,8 +37,8 @@ A desktop application time tracker for Windows built with **C# (.NET 9)** and **
 ### Getting Started
 
 ```bash
-git clone https://github.com/CrazyDarks/TimeTreking.git
-cd TimeTreking
+git clone https://github.com/CrazyDarks/TimeTraking.git
+cd TimeTraking
 dotnet run --project TimeTraking/TimeTraking.csproj
 ```
 
@@ -83,8 +83,8 @@ dotnet build
 ### Запуск
 
 ```bash
-git clone https://github.com/CrazyDarks/TimeTreking.git
-cd TimeTreking
+git clone https://github.com/CrazyDarks/TimeTraking.git
+cd TimeTraking
 dotnet run --project TimeTraking/TimeTraking.csproj
 ```
 
