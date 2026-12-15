@@ -6,7 +6,7 @@
 
 ## English
 
-A desktop application time tracker for Windows built with **C# (.NET 9)** and **Avalonia UI 12**.
+A desktop application time tracker for Windows built with **C# (.NET 9)** and **Avalonia UI**.
 
 ### Features
 
@@ -52,7 +52,7 @@ dotnet build
 
 ## Українська
 
-Десктопний трекер часу роботи програм для Windows, написаний на **C# (.NET 9)** та **Avalonia UI 12**.
+Десктопний трекер часу роботи програм для Windows, написаний на **C# (.NET 9)** та **Avalonia UI**.
 
 ### Можливості
 
